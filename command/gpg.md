@@ -408,6 +408,20 @@ uid           [  不明  ] user02 <user02@home.local>
 sub   cv25519 2025-07-31 [E]
 ```
 
+````{note}
+Windows に鍵をインポートするときに下記のエラーが発生する場合がある。
+
+```text
+gpg: failed to start keyboxd '/usr/lib/gnupg/keyboxd': Configuration error
+```
+
+*%USERPROFILE%\\.gnupg\common.conf* から下記の行をコメントアウトする。
+
+```text
+use-keyboxd
+```
+````
+
 ## ローカル署名
 
 user02 の公開鍵を user01 で署名して信頼する。パスワードの入力が求められる。
