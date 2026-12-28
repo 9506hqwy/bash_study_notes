@@ -22,6 +22,7 @@ paste
 sed
 selinux
 ssh
+systemd-run
 tail
 tcpdump
 tmux
