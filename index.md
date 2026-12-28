@@ -16,6 +16,7 @@ input
 arithmetic
 regular_expression
 profile
+keybind
 ```
 
 - [GNU Bash manual](https://www.gnu.org/software/bash/manual/)
